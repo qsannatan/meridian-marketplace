@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="List an item for sale or trade on Meridian Market.">
+  <title>Sell an item — Meridian Market</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/market.css">
+  <link rel="stylesheet" href="css/chatbot.css">
+    <link rel="canonical" href="__SITE_URL__/sell.html">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#14271b">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Meridian">
+    <meta property="og:title" content="Sell an item — Meridian Market">
+    <meta property="og:description" content="List an item for sale or trade on Meridian Market.">
+    <meta property="og:url" content="__SITE_URL__/sell.html">
+    <meta property="og:image" content="__SITE_URL__/assets/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sell an item — Meridian Market">
+    <meta name="twitter:description" content="List an item for sale or trade on Meridian Market.">
+    <meta name="twitter:image" content="__SITE_URL__/assets/og-image.png">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/og-image.png">
+</head>
+<body data-page="sell">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="market.html" aria-label="Meridian Market home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M6 25V7l10 11L26 7v18" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Meridian<span class="brand-dot">.</span><small class="brand-sub">Market</small></span></a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary"><ul>
+        <li><a href="market.html">Marketplace</a></li><li><a href="browse.html">Browse</a></li><li><a href="sell.html" aria-current="page">Sell</a></li><li><a href="dashboard.html">Dashboard</a></li><li><a href="messages.html">Messages</a></li><li><a href="auth.html" class="nav-cta" id="auth-link">Log in</a></li><li><a href="signup.html" class="signup-nav" id="signup-link">Sign up</a></li>
+      </ul></nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container"><p class="eyebrow" data-reveal><span class="eyebrow-icon" aria-hidden="true">✦</span> Sell</p><h1 data-reveal>Give it a <em>second life.</em></h1><p class="lead" data-reveal>A good photo and an honest description go a long way. You can list for sale, for trade, or both.</p></div>
+    </section>
+    <section class="section section--tight">
+      <div class="container sell-layout">
+        <form class="form-card sell-form" id="sell-form">
+          <div class="field"><label for="s-title">Title *</label><input id="s-title" name="title" maxlength="120" placeholder="e.g. Oak bookshelf, excellent condition" required></div>
+          <div class="field-row">
+            <div class="field"><label for="s-category">Category *</label><select id="s-category" name="category" required><option value="">Choose…</option></select></div>
+            <div class="field"><label for="s-condition">Condition *</label><select id="s-condition" name="condition" required><option value="">Choose…</option><option>New</option><option>Like New</option><option>Good</option><option>Fair</option></select></div>
+          </div>
+          <div class="field"><label for="s-description">Description *</label><textarea id="s-description" name="description" rows="6" maxlength="5000" placeholder="Tell buyers what makes it good, and anything they should know." required></textarea></div>
+          <div class="field"><label for="s-specs">Product specifications <span class="optional">(optional)</span></label><textarea id="s-specs" name="specs" rows="6" maxlength="6000" placeholder="Brand: Canon&#10;Model: AE-1 Program&#10;Lens: 50mm f/1.8&#10;Colour: Silver&#10;Year: 1978"></textarea><small class="field-hint" id="specs-hint">One detail per line as “Label: value”. Buyers can expand these on your listing — up to 24 details. <b id="specs-count">0 / 24</b></small></div>
+          <fieldset class="type-fieldset">
+            <legend>Listing type *</legend>
+            <label class="radio-card"><input type="radio" name="listing_type" value="sale" checked><span><strong>For sale</strong><small>Set a price and sell it outright.</small></span></label>
+            <label class="radio-card"><input type="radio" name="listing_type" value="trade"><span><strong>For trade</strong><small>Swap it for something else.</small></span></label>
+            <label class="radio-card"><input type="radio" name="listing_type" value="both"><span><strong>Sale or trade</strong><small>Accept either offer.</small></span></label>
+          </fieldset>
+          <div class="field-row">
+            <div class="field"><label for="s-price">Price ($) *</label><input id="s-price" name="price" type="number" min="0" step="0.01" value="0" required></div>
+            <div class="field" id="trade-for-field" hidden><label for="s-trade-for">What would you accept in trade?</label><input id="s-trade-for" name="trade_for" placeholder="e.g. a mechanical keyboard"></div>
+          </div>
+          <div class="field">
+            <label for="s-images">Photos * <small class="optional">(at least one required)</small></label>
+            <label class="upload-zone" for="s-images"><span aria-hidden="true">＋</span><strong>Add photos</strong><small>PNG, JPG, WEBP or GIF · up to 6 images · 2 MB each · required</small></label>
+            <input id="s-images" name="images" type="file" accept="image/png,image/jpeg,image/webp,image/gif" multiple hidden>
+            <div class="image-previews" id="image-previews"></div>
+            <small class="field-error" id="images-error"></small>
+          </div>
+          <button class="btn" type="submit">Publish listing <span aria-hidden="true">→</span></button>
+          <p class="form-status" id="sell-status" role="status" aria-live="polite"></p>
+          <p class="form-note">Publishing also sends a listing notification through Formspree.</p>
+        </form>
+        <aside class="sell-tips" data-reveal>
+          <h2>Tips for a great listing</h2>
+          <ol class="tip-list"><li><strong>Use natural light.</strong> A clear photo beats a filtered one.</li><li><strong>Show the flaws.</strong> Honesty prevents awkward conversations later.</li><li><strong>Be specific.</strong> Brand, dimensions, and age help buyers decide.</li><li><strong>Price realistically.</strong> Check similar listings first.</li><li><strong>Reply quickly.</strong> Fast answers close more deals.</li></ol>
+          <div class="tip-note"><span aria-hidden="true">✦</span><p>You can edit or remove your listing any time from your dashboard.</p></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand brand--footer" href="market.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M6 25V7l10 11L26 7v18" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Meridian<span class="brand-dot">.</span><small class="brand-sub">Market</small></span></a><p class="footer-about">Buy, sell, and exchange with confidence.</p></div>
+      <div><h3>Marketplace</h3><ul class="footer-links"><li><a href="market.html">Home</a></li><li><a href="browse.html">Browse</a></li><li><a href="sell.html">Sell an item</a></li><li><a href="dashboard.html">Dashboard</a></li><li><a href="messages.html">Messages</a></li></ul></div>
+      <div><h3>Elsewhere</h3><ul class="footer-links"><li><a href="index.html">Studio website</a></li><li><a href="mailto:hello@meridian.example">hello@meridian.example</a></li><li><a href="admin.html">Admin</a></li></ul></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year">2026</span> Meridian Market.</span><span>Built for better second lives.</span></div>
+  </footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="js/main.js"></script>
+  <script src="js/market.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

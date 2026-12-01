@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in — Meridian Market</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/market.css">
+  <link rel="stylesheet" href="css/chatbot.css">
+    <meta name="description" content="Sign in to your Meridian Market account to buy, sell, trade, and message members.">
+    <link rel="canonical" href="__SITE_URL__/auth.html">
+    <meta name="robots" content="noindex, follow">
+    <meta name="theme-color" content="#14271b">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Meridian">
+    <meta property="og:title" content="Sign in — Meridian Market">
+    <meta property="og:description" content="Sign in to your Meridian Market account to buy, sell, trade, and message members.">
+    <meta property="og:url" content="__SITE_URL__/auth.html">
+    <meta property="og:image" content="__SITE_URL__/assets/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sign in — Meridian Market">
+    <meta name="twitter:description" content="Sign in to your Meridian Market account to buy, sell, trade, and message members.">
+    <meta name="twitter:image" content="__SITE_URL__/assets/og-image.png">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/og-image.png">
+</head>
+<body data-page="auth">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="market.html" aria-label="Meridian Market home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M6 25V7l10 11L26 7v18" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Meridian<span class="brand-dot">.</span><small class="brand-sub">Market</small></span></a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary"><ul>
+        <li><a href="market.html">Marketplace</a></li><li><a href="browse.html">Browse</a></li><li><a href="sell.html">Sell</a></li><li><a href="dashboard.html">Dashboard</a></li><li><a href="messages.html">Messages</a></li><li><a href="auth.html" class="nav-cta" id="auth-link">Log in</a></li><li><a href="signup.html" class="signup-nav" id="signup-link">Sign up</a></li>
+      </ul></nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section section--tight">
+      <div class="container auth-layout">
+        <div class="auth-intro" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-icon" aria-hidden="true">✦</span> Your account</p>
+          <h1>One account. <em>Every deal.</em></h1>
+          <p class="lead">Sign in to post listings, buy items, propose trades, and keep all your conversations in one place.</p>
+          <ul class="tick-list auth-ticks"><li>Track orders and trades</li><li>Message sellers directly</li><li>Manage your listings</li></ul>
+        </div>
+        <div class="form-card auth-card" data-reveal>
+          <div class="auth-tabs" role="tablist" aria-label="Account actions">
+            <button type="button" class="auth-tab is-active" data-auth-tab="login" role="tab" aria-selected="true">Log in</button>
+            <a class="auth-tab" data-auth-tab="signup" role="tab" aria-selected="false" href="signup.html">Create account</a>
+          </div>
+          <form id="login-form">
+            <div class="field"><label for="login-email">Email</label><input id="login-email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="login-password">Password</label><input id="login-password" type="password" autocomplete="current-password" required></div>
+            <button class="btn" type="submit">Log in</button>
+          </form>
+          <p class="form-status" id="auth-status" role="status" aria-live="polite"></p>
+          <p class="auth-signup-note">New here? <a class="text-link" href="signup.html">Open the signup portal <span aria-hidden="true">→</span></a></p>
+          <div class="demo-accounts"><strong>Demo accounts</strong><p><code>demo@example.com</code> / <code>demo1234</code><br><code>seller@example.com</code> / <code>seller1234</code><br><code>admin@example.com</code> / <code>admin1234</code></p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand brand--footer" href="market.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M6 25V7l10 11L26 7v18" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Meridian<span class="brand-dot">.</span><small class="brand-sub">Market</small></span></a><p class="footer-about">Buy, sell, and exchange with confidence.</p></div>
+      <div><h3>Marketplace</h3><ul class="footer-links"><li><a href="market.html">Home</a></li><li><a href="browse.html">Browse</a></li><li><a href="sell.html">Sell an item</a></li><li><a href="dashboard.html">Dashboard</a></li><li><a href="messages.html">Messages</a></li></ul></div>
+      <div><h3>Elsewhere</h3><ul class="footer-links"><li><a href="index.html">Studio website</a></li><li><a href="mailto:hello@meridian.example">hello@meridian.example</a></li><li><a href="admin.html">Admin</a></li></ul></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year">2026</span> Meridian Market.</span><span>Built for better second lives.</span></div>
+  </footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="js/main.js"></script>
+  <script src="js/market.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

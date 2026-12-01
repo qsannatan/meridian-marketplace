@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="View a marketplace listing.">
+  <title>Listing — Meridian Market</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/market.css">
+  <link rel="stylesheet" href="css/chatbot.css">
+    <link rel="canonical" href="__SITE_URL__/listing.html">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#14271b">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Meridian">
+    <meta property="og:title" content="Listing — Meridian Market">
+    <meta property="og:description" content="View a marketplace listing.">
+    <meta property="og:url" content="__SITE_URL__/listing.html">
+    <meta property="og:image" content="__SITE_URL__/assets/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Listing — Meridian Market">
+    <meta name="twitter:description" content="View a marketplace listing.">
+    <meta name="twitter:image" content="__SITE_URL__/assets/og-image.png">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/og-image.png">
+</head>
+<body data-page="listing">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="market.html" aria-label="Meridian Market home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M6 25V7l10 11L26 7v18" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Meridian<span class="brand-dot">.</span><small class="brand-sub">Market</small></span></a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary"><ul>
+        <li><a href="market.html">Marketplace</a></li><li><a href="browse.html" aria-current="page">Browse</a></li><li><a href="sell.html">Sell</a></li><li><a href="dashboard.html">Dashboard</a></li><li><a href="messages.html">Messages</a></li><li><a href="auth.html" class="nav-cta" id="auth-link">Log in</a></li><li><a href="signup.html" class="signup-nav" id="signup-link">Sign up</a></li>
+      </ul></nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section section--tight">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="market.html">Market</a><span>/</span><a href="browse.html">Browse</a><span>/</span><span id="crumb-title">Listing</span></nav>
+        <div id="listing-detail"><div class="loading-note">Loading listing…</div></div>
+      </div>
+    </section>
+    <section class="section section--tight" id="related-section" hidden>
+      <div class="container">
+        <div class="section-head"><p class="eyebrow"><span class="eyebrow-icon" aria-hidden="true">✦</span> Keep looking</p><h2>More like this</h2></div>
+        <div class="listing-grid" id="related-listings"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand brand--footer" href="market.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M6 25V7l10 11L26 7v18" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Meridian<span class="brand-dot">.</span><small class="brand-sub">Market</small></span></a><p class="footer-about">Buy, sell, and exchange with confidence.</p></div>
+      <div><h3>Marketplace</h3><ul class="footer-links"><li><a href="market.html">Home</a></li><li><a href="browse.html">Browse</a></li><li><a href="sell.html">Sell an item</a></li><li><a href="dashboard.html">Dashboard</a></li><li><a href="messages.html">Messages</a></li></ul></div>
+      <div><h3>Elsewhere</h3><ul class="footer-links"><li><a href="index.html">Studio website</a></li><li><a href="mailto:hello@meridian.example">hello@meridian.example</a></li><li><a href="admin.html">Admin</a></li></ul></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year">2026</span> Meridian Market.</span><span>Built for better second lives.</span></div>
+  </footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="js/main.js"></script>
+  <script src="js/market.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

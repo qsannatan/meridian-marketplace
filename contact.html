@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Get in touch with Meridian. Tell us what you're working on.">
+  <title>Contact — Meridian</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/chatbot.css">
+    <link rel="canonical" href="__SITE_URL__/contact.html">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#14271b">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Meridian">
+    <meta property="og:title" content="Contact — Meridian">
+    <meta property="og:description" content="Get in touch with Meridian. Tell us what you&#x27;re working on.">
+    <meta property="og:url" content="__SITE_URL__/contact.html">
+    <meta property="og:image" content="__SITE_URL__/assets/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Contact — Meridian">
+    <meta name="twitter:description" content="Get in touch with Meridian. Tell us what you&#x27;re working on.">
+    <meta name="twitter:image" content="__SITE_URL__/assets/og-image.png">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/og-image.png">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Meridian home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M6 25V7l10 11L26 7v18" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span>Meridian<span class="brand-dot">.</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="market.html">Marketplace</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html" aria-current="page" class="nav-cta">Let's talk</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-reveal><span class="eyebrow-icon" aria-hidden="true">✦</span> Contact</p>
+        <h1 data-reveal>Let's start with <em>a conversation.</em></h1>
+        <p class="lead" data-reveal>Tell us a little about what you're working on. We usually reply within two business days.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container contact-grid">
+        <aside class="contact-aside" data-reveal>
+          <h2>The essentials</h2>
+          <div class="contact-item"><span class="contact-icon" aria-hidden="true">@</span><div><h3>Email</h3><a href="mailto:hello@meridian.example">hello@meridian.example</a></div></div>
+          <div class="contact-item"><span class="contact-icon" aria-hidden="true">☎</span><div><h3>Phone</h3><a href="tel:+15550142000">+1 (555) 014-2000</a></div></div>
+          <div class="contact-item"><span class="contact-icon" aria-hidden="true">⌖</span><div><h3>Studio</h3><p>214 Harbor Street<br>Portland, OR 97209</p></div></div>
+          <div class="contact-item"><span class="contact-icon" aria-hidden="true">◷</span><div><h3>Hours</h3><p>Mon–Fri, 9:00–18:00 PT</p></div></div>
+          <div class="map-card" role="img" aria-label="Decorative map showing the studio location"><span class="map-pin" aria-hidden="true"></span><span class="map-label">Portland, OR</span></div>
+        </aside>
+
+        <div class="form-card" data-reveal>
+          <h2>Send a message</h2>
+          <p class="muted">Fields marked * are required.</p>
+          <form id="contact-form" action="https://formspree.io/f/moedzenw" method="POST" novalidate>
+            <input type="hidden" name="_subject" value="New enquiry from Meridian Studio">
+            <label class="sr-only" for="_gotcha">Leave this field empty</label>
+            <input class="sr-only" type="text" id="_gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
+            <div class="field-row">
+              <div class="field"><label for="name">Your name *</label><input id="name" name="name" type="text" autocomplete="name" required><span class="field-error" id="name-error" aria-live="polite"></span></div>
+              <div class="field"><label for="email">Email address *</label><input id="email" name="email" type="email" autocomplete="email" required><span class="field-error" id="email-error" aria-live="polite"></span></div>
+            </div>
+            <div class="field"><label for="company">Company</label><input id="company" name="company" type="text" autocomplete="organization"><span class="field-error" id="company-error" aria-live="polite"></span></div>
+            <div class="field">
+              <label for="topic">What can we help with?</label>
+              <select id="topic" name="topic"><option>Brand &amp; strategy</option><option>Digital products</option><option>Growth support</option><option>Something else</option></select>
+            </div>
+            <div class="field"><label for="message">Tell us a bit about it *</label><textarea id="message" name="message" rows="6" required></textarea><span class="field-error" id="message-error" aria-live="polite"></span></div>
+            <button class="btn" type="submit">Send message <span aria-hidden="true">→</span></button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+          <p class="form-note">Your message is delivered securely through Formspree. We usually reply within two business days.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand--footer" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M6 25V7l10 11L26 7v18" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Meridian<span class="brand-dot">.</span></span></a>
+        <p class="footer-about">A small studio doing careful work for ambitious teams.</p>
+      </div>
+      <div><h3>Explore</h3><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="market.html">Marketplace</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h3>Say hello</h3><ul class="footer-links"><li><a href="mailto:hello@meridian.example">hello@meridian.example</a></li><li><a href="tel:+15550142000">+1 (555) 014-2000</a></li></ul></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year">2026</span> Meridian Studio. All rights reserved.</span><span>Made with care.</span></div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

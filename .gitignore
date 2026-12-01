@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local data and uploaded content
+data/*.db
+data/*.db-wal
+data/*.db-shm
+uploads/
+
+# Secrets and logs
+.env
+*.log
