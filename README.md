@@ -7,6 +7,12 @@ This folder contains two things:
 
 The marketplace front end is plain HTML/CSS/JavaScript. The backend is a single Python file using only the standard library, so there is nothing to install.
 
+## Links
+
+- **GitHub repository:** https://github.com/qsannatan/meridian-marketplace
+- **Website (local server):** http://localhost:8000/index.html
+- **Marketplace (local server):** http://localhost:8000/market.html
+
 ## Run it
 
 From this folder:
